@@ -99,6 +99,13 @@ npx wrangler deploy --dry-run --outdir dist-worker
 - Preview: https://site-x40lft-preview.freebuff.site
 - Production: https://site-x40lft.freebuff.site
 
+### תצוגה ציבורית ב-GitHub Pages
+
+לנוחות גלישה בסינון אתרוג (שחוסם את דומיין `freebuff.site`), קיימת גם תצוגה ציבורית לקריאה באתר:
+https://shlomoraviv.github.io/zmanei-tfila-ramla/
+
+התצוגה נבנית אוטומטית מ-GitHub Actions בכל דחיפה לענף `main` וגם מדי יום בשעה 03:00 UTC, כך שזמני התפילות מרועננים מהמנוע ההלכתי בכל יום. היא כוללת את הדף הציבורי, בתי הכנסת והזמנים; אזור הניהול, העוזר החכם והפעולות הדינמיות זמינים באתר המלא של Freebuff Sites.
+
 משתני הסביבה (`FREEBUFF_CLIENT_ID`, `FREEBUFF_ISSUER`, `APP_ORIGIN`) מוזרקים אוטומטית על ידי Sites בכל סביבה.
 
 ## אבטחה — עיקרי הדברים
