@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-worker/
+.wrangler/
+.dev.vars
+.secrets/
+.admin-setup-code.txt
+*.local
+coverage/
+public/static-data.json
+.wrangler-dev.log
+.DS_Store
